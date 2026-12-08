@@ -105,8 +105,8 @@ Object detection helps identify pedestrians, vehicles, and traffic signs. Sensor
 - Unusual traffic situations may require more advanced decision-making.
 
 **References:**
-- (Waymo Driver: https://waymo.com/waymo-driver/)
-- (Waymo Safety Research: https://waymo.com/safety/research/)
+- Waymo Driver: (https://waymo.com/waymo-driver/)
+- Waymo Safety Research: (https://waymo.com/safety/research/)
 ### Application 2: Speech Recognition
 
 **Real-world Example: Google Meet**
