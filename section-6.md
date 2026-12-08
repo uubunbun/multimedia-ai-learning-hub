@@ -197,15 +197,15 @@ and reliability.
 
 ## 7. Learning Reflection
 
--Key Learning Points:
+- Key Learning Points:
 
 I learned that different multimedia AI tasks require different evaluation metrics. For example, classification uses Accuracy and F1-score, object detection uses mAP and IoU, and speech recognition uses WER.
 
--Limitation or Misconception:
+- Limitation or Misconception:
 
 I previously thought that higher accuracy always meant a better AI model. However, accuracy alone may not reflect model performance, especially when datasets are imbalanced. AI systems can also be affected by bias, privacy risks, and environmental conditions.
 
--Verified Technical Claim:
+- Verified Technical Claim:
 
 According to the NIST AI Risk Management Framework (2023), trustworthy AI requires consideration of validity, reliability, safety, security, and fairness throughout the AI lifecycle.
 
