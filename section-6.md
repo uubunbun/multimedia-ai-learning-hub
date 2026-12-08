@@ -47,26 +47,22 @@
 
 Multimedia AI Evaluation Workflow
 
-The following workflow illustrates the main stages of a multimedia AI system, from input data to evaluation and improvement.
-
-```mermaid
-flowchart TD
-    A["Input Data<br/>Image / Video / Audio"]
-    B["Preprocessing<br/>Resize / Normalize / Noise Reduction"]
-    C["AI Model<br/>Classification / Detection / Recognition / Generation"]
-    D["Model Output<br/>Predictions / Generated Results"]
-    E["Evaluation<br/>Accuracy / IoU / WER / FID"]
-    F["Analysis and Improvement<br/>Robustness / Bias / Limitations"]
-
-    A --> B --> C --> D --> E --> F
-    F -.-> B
-```
+(To be completed)
 
 ## 3. Technical Comparison
 
-Task-Specific Evaluation Metrics Comparison
+### Task-Specific Evaluation Metrics Comparison
 
-(To be completed)
+Different AI tasks require different evaluation metrics to measure their performance. The following table compares commonly used evaluation metrics for different AI applications.
+
+| AI Task | Evaluation Metrics | Purpose |
+|---|---|---|
+| Image Classification | Accuracy, Precision, Recall, F1-score | Measure classification performance |
+| Object Detection | IoU, mAP | Measure object localization and detection performance |
+| Image Segmentation | IoU, Dice Score | Measure pixel-level segmentation accuracy |
+| Speech Recognition | WER, CER | Measure transcription errors |
+| Audio Classification | Accuracy, F1-score | Measure sound classification performance |
+| Image Generation | FID, CLIPScore | Evaluate image quality and text-image alignment |
 
 ## 4. Real-World Applications
 
