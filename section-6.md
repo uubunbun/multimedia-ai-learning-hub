@@ -80,42 +80,67 @@ Different AI tasks require different evaluation metrics to measure their perform
 
 ### Application 1: Autonomous Driving
 
-Autonomous driving systems use multimedia AI
-to understand the surrounding environment.
+**Real-world Example: Waymo**
 
-Computer vision techniques are used to detect
-vehicles, pedestrians, traffic signs, and road
-conditions.
+**AI Technology:**
+- Computer Vision
+- Object Detection
+- Sensor Fusion
+- Machine Learning
 
-Object detection and image segmentation help
-the vehicle identify objects and understand
-road scenes.
+**Application:**
 
-However, performance may be affected by poor
-lighting, heavy rain, occlusion, and unusual
-road conditions.
+Waymo uses AI and multiple sensors, including cameras, LiDAR, and radar, to understand the surrounding environment.
 
-Source: Waymo Safety Research
-https://waymo.com/safety/
+Object detection helps identify pedestrians, vehicles, and traffic signs. Sensor fusion combines information from different sensors to support real-time driving decisions.
+
+**Advantages:**
+- Reduces the need for human drivers.
+- Provides real-time environmental perception.
+- Helps improve driving efficiency and road safety.
+
+**Limitations:**
+- Complex road conditions may challenge the perception system.
+- Sensor performance may be affected by environmental conditions.
+- Unusual traffic situations may require more advanced decision-making.
+
+**References:**
+- (Waymo Driver: https://waymo.com/waymo-driver/)
+- (Waymo Safety Research: https://waymo.com/safety/research/)
 ### Application 2: Speech Recognition
 
-Speech recognition systems convert spoken
-language into written text.
+**Real-world Example: Google Meet**
 
-They are widely used in voice assistants,
-automatic subtitles, and voice-controlled
-applications.
+**AI Technology:**
+- Speech Recognition
+- Natural Language Processing (NLP)
+- Automatic Speech-to-Text
 
-Their performance can be evaluated using
-Word Error Rate (WER) and Character Error
-Rate (CER).
+**Application:**
 
-However, background noise, accents, and
-different speaking speeds may reduce
-recognition accuracy.
+Google Meet uses speech recognition technology to convert spoken language into text in real time.
 
-Source: Hugging Face Audio Course
-https://huggingface.co/learn/audio-course/
+This feature provides live captions during online meetings and helps users understand conversations more easily.
+
+**Advantages:**
+- Helps people with hearing difficulties follow conversations.
+- Makes online meetings easier to understand.
+- Supports multiple languages.
+
+**Limitations:**
+- Background noise may affect recognition accuracy.
+- Different accents and speaking speeds may cause transcription errors.
+- Technical terms and unclear pronunciation may be difficult to recognize correctly.
+
+**Evaluation Metrics:**
+- Word Error Rate (WER)
+- Character Error Rate (CER)
+
+**References:**
+- Google Meet Live Captions:
+  (https://support.google.com/meet/answer/15077804)
+- Google Meet Accessibility:
+  (https://support.google.com/meet/answer/16175468)
 ## 5. Curated Learning Resources
 
 ### Resource 1— Classification Evaluation
