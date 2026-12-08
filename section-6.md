@@ -78,85 +78,146 @@ Different AI tasks require different evaluation metrics to measure their perform
 
 ## 4. Real-World Applications
 
-### Application 1
+### Application 1: Autonomous Driving
 
-(To be completed with citation)
+Autonomous driving systems use multimedia AI
+to understand the surrounding environment.
 
-### Application 2
+Computer vision techniques are used to detect
+vehicles, pedestrians, traffic signs, and road
+conditions.
 
-(To be completed with citation)
+Object detection and image segmentation help
+the vehicle identify objects and understand
+road scenes.
 
+However, performance may be affected by poor
+lighting, heavy rain, occlusion, and unusual
+road conditions.
+
+Source: Waymo Safety Research
+https://waymo.com/safety/
+### Application 2: Speech Recognition
+
+Speech recognition systems convert spoken
+language into written text.
+
+They are widely used in voice assistants,
+automatic subtitles, and voice-controlled
+applications.
+
+Their performance can be evaluated using
+Word Error Rate (WER) and Character Error
+Rate (CER).
+
+However, background noise, accents, and
+different speaking speeds may reduce
+recognition accuracy.
+
+Source: Hugging Face Audio Course
+https://huggingface.co/learn/audio-course/
 ## 5. Curated Learning Resources
 
-### Resource 1
+### Resource 1— Classification Evaluation
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:Model Evaluation: Quantifying the Quality of Predictions
+- Author / Organization:Scikit-learn Developers
+- Type and Year:Official Documentation, continuously updated
+- DOI / URL:https://scikit-learn.org/stable/modules/model_evaluation.html?utm_source
+- Supported Concept:Accuracy, Precision, Recall, F1-score
+- Learning Value:Explains how to evaluate classification models using different metrics.
 
-### Resource 2
+### Resource 2— Object Detection Evaluation
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:Microsoft COCO Dataset
+- Author / Organization:Microsoft and COCO Contributors
+- Type and Year:Dataset and Evaluation Benchmark, 2014 onward
+- DOI / URL:https://cocodataset.org/?utm_source
+- Supported Concept:Object Detection, IoU, mAP
+- Learning Value:Provides a widely used benchmark for understanding object detection performance.
 
-### Resource 3
+### Resource 3— Speech Recognition Evaluation
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:Automatic Speech Recognition Evaluation
+- Author / Organization:Hugging Face
+- Type and Year:Online Learning Course, continuously updated
+- DOI / URL:https://huggingface.co/learn/audio-course/chapter5/evaluation?utm_source
+- Supported Concept:Speech Recognition, WER
+- Learning Value:Explains how speech recognition systems are evaluated using error rates.
 
-### Resource 4
+### Resource 4— AI Robustness and Risk
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:— AI Robustness and Risk
+- Author / Organization:National Institute of Standards and Technology (NIST)
+- Type and Year:Technical Framework, 2023
+- DOI / URL:https://doi.org/10.6028/NIST.AI.100-1?utm_source
+- Supported Concept:Robustness, Trustworthiness, AI Risks
+- Learning Value:Provides a framework for identifying, assessing, and managing AI risks.
 
-### Resource 5
+### Resource 5— AI Copyright
 
-- Title:
-- Author / Organization:
-- Type and Year:
-- DOI / URL:
-- Supported Concept:
-- Learning Value:
+- Title:Generative AI and Intellectual Property
+- Author / Organization:World Intellectual Property Organization (WIPO)
+- Type and Year:Official Online Resource
+- DOI / URL:https://www.wipo.int/about-ip/en/frontier_technologies/ai/?utm_source
+- Supported Concept:Copyright, Generative AI, Intellectual Property
+- Learning Value:Introduces intellectual property issues related to artificial intelligence.
 
 ## 6. Related Learning Modules
 
-- [Image Classification and Object Detection](section-2.md)
-- [Image Segmentation and Visual Understanding](section-3.md)
-- [Speech and Audio Intelligence](section-4.md)
-- [Generative AI for Multimedia](section-5.md)
+### Related Learning Modules
 
+**1. Image Classification and Object Detection**
+
+These tasks require evaluation metrics such as
+Accuracy, Precision, Recall, IoU, and mAP to
+measure prediction performance.
+
+**2. Image Segmentation and Visual Understanding**
+
+Segmentation models use IoU and Dice Score
+to evaluate pixel-level prediction accuracy.
+
+**3. Speech and Audio Intelligence**
+
+Speech recognition uses WER and CER to measure
+transcription errors, while audio classification
+uses Accuracy and F1-score.
+
+**4. Generative AI for Multimedia**
+
+Generative models can be evaluated using FID
+and CLIPScore to analyze image quality and
+text-image alignment.
+
+All these modules require evaluation to
+understand model performance, limitations,
+and reliability.
 (Explain the conceptual relationships.)
 
 ## 7. Learning Reflection
 
-- Key Learning Points:
-- Limitation or Misconception:
-- Verified Technical Claim:
+-Key Learning Points:
 
-(To be completed in approximately 100–150 words.)
+I learned that different multimedia AI tasks require different evaluation metrics. For example, classification uses Accuracy and F1-score, object detection uses mAP and IoU, and speech recognition uses WER.
+
+-Limitation or Misconception:
+
+I previously thought that higher accuracy always meant a better AI model. However, accuracy alone may not reflect model performance, especially when datasets are imbalanced. AI systems can also be affected by bias, privacy risks, and environmental conditions.
+
+-Verified Technical Claim:
+
+According to the NIST AI Risk Management Framework (2023), trustworthy AI requires consideration of validity, reliability, safety, security, and fairness throughout the AI lifecycle.
+
 
 ## 8. AI and Source Use
 
-(To be completed)
+AI tools, including ChatGPT, were used to assist with understanding technical concepts, organizing research materials, and improving English writing.
 
----
+Technical information was referenced from official documentation, research publications, and recognized organizations such as Scikit-learn, COCO, Hugging Face, and NIST.
 
----
+The information was reviewed and cross-checked against the original sources before being included in this section.
 
+All diagrams and comparison tables created for this section were prepared for educational purposes.
 [← Previous: Section 5](section-5.md) |
 [Back to Homepage](README.md)
