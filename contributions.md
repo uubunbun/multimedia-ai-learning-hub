@@ -16,7 +16,7 @@
 | 3 | TBD | TBD | Image Segmentation and Visual Understanding |
 | 4 | TBD | TBD | Speech and Audio Intelligence |
 | 5 | TBD | TBD | Generative AI for Multimedia |
-| 6 | TBD | TBD | Applications, Evaluation, and Limitations |
+| 6 | 1120365 | 陳妤恩 | Applications, Evaluation, and Limitations |
 
 ## 2. Individual Contributions
 
