@@ -218,7 +218,6 @@ text-image alignment.
 All these modules require evaluation to
 understand model performance, limitations,
 and reliability.
-(Explain the conceptual relationships.)
 
 ## 7. Learning Reflection
 
